@@ -21,10 +21,11 @@ app.config['SQLALCHEMY_DATABASE_URI'] = f'postgresql://{DB_USER}:{DB_PASS}@{DB_H
 # app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
 
 # --- AWS CONFIGURATION (Yahan apni details dalein) ---
+# --- AWS CONFIGURATION ---
 app.config['S3_BUCKET'] = os.getenv('S3_BUCKET')
 app.config['S3_KEY'] = os.getenv('S3_KEY')
 app.config['S3_SECRET'] = os.getenv('S3_SECRET')
-app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DB_URI')
+app.config['S3_REGION'] = os.getenv('S3_REGION')  # <--- YE LINE MISSING THI, ISAY ADD KAREIN
 
 # Connect to AWS S3
 s3 = boto3.client(
