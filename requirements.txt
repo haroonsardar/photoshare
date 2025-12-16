@@ -1,0 +1,10 @@
+flask
+flask-sqlalchemy
+flask-login
+werkzeug
+boto3
+psycopg2-binary
+textblob
+Pillow
+python-dotenv
+gunicorn
